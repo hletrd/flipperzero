@@ -23,8 +23,6 @@
 
 ---
 
-## What's here
-
 Flipper Zero firmware forks, app collections and protocol databases as 14 git submodules, each pinned to one commit, and notes in [`docs/`](docs/) on RF protocols, smart keys, the SD card layout and the differences between the firmwares.
 
 This is personal research material, not a product. It is for backing up and recovering your own Flipper Zero, for looking into RF devices you own (key fobs, garage remotes, RFID and iButton keys) and for learning about wireless security.
