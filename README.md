@@ -29,11 +29,11 @@ This is personal research material, not a product. It is for backing up and reco
 
 ## Quickstart with agents
 
-```sh
-claude "Set up https://github.com/hletrd/flipperzero by following its docs/agent-quickstart.md"
-```
+Give your coding agent this prompt:
 
-Codex and other coding agents take the same text.
+```text
+Set up https://github.com/hletrd/flipperzero by following its docs/agent-quickstart.md
+```
 
 ## Slowstart for humans
 
