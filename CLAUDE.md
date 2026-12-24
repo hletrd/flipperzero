@@ -59,7 +59,7 @@ cd apps/tpms && ufbt build
 # → ~/.ufbt/build/<app>.fap
 ```
 
-`.fap` files are ABI-locked to the firmware they're built against. Stock and Momentum currently share API 87.1, so apps built against either tend to work on both. Unleashed/RogueMaster have divergent ABIs — their `.fap` files are not portable.
+`.fap` files are ABI-locked to the firmware they're built against. As of 2026-12-24 stock is on API 88.5 and Momentum on 87.1, so rebuild apps for the firmware they run on. Unleashed/RogueMaster have divergent ABIs — their `.fap` files are not portable.
 
 ## Working with the Flipper
 

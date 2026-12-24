@@ -16,7 +16,7 @@ Start it in an empty folder.
 - Follow [Steps](#steps) and stop there. The last command should print the folder of the update package:
 
   ```text
-  forks/momentum/dist/f7-C/f7-update-mntm-HEAD-a663836b
+  forks/momentum/dist/f7-C/f7-update-mntm-HEAD-d3f89dfe
   ```
 
 - Show the user the real output, say whether it matches, and list what you installed and where.

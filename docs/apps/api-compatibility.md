@@ -11,14 +11,14 @@ This is intentional — it prevents old apps using removed/renamed APIs from cra
 
 ## Where each firmware sits
 
-As of mid-2026:
+As of 2026-12-24 (stock, Momentum and Unleashed read from `targets/f7/api_symbols.csv` at the pinned commits):
 
 | Firmware | API | Notes |
 |---|---|---|
-| Stock OFW | 87.x (latest 87.1) | Reference |
-| Momentum (mntm-012) | 87.1 | Tracks stock closely |
+| Stock OFW | 88.5 | Reference |
+| Momentum (mntm-dev d3f89dfe) | 87.1 | One major version behind stock |
 | Momentum-Apps | 87.1 | Same as Momentum |
-| Unleashed (unlshd-015) | own UL ABI | Diverges from stock |
+| Unleashed (dev 0e4ee5a1) | 88.41 (own UL ABI) | Diverges from stock |
 | RogueMaster (RM0422) | tracks UL | Diverges from stock |
 | SyberxSpace (RM-derived) | tracks RM | Diverges from stock |
 
@@ -26,12 +26,12 @@ As of mid-2026:
 
 | App built for → Run on ↓ | Stock | Momentum | Unleashed | RogueMaster |
 |---|---|---|---|---|
-| **Stock** | ✅ | ✅ usually | ❌ | ❌ |
-| **Momentum** | ✅ usually | ✅ | ❌ | ❌ |
+| **Stock** | ✅ | ❌ (88 vs 87) | ❌ | ❌ |
+| **Momentum** | ❌ (87 vs 88) | ✅ | ❌ | ❌ |
 | **Unleashed** | ❌ | ❌ | ✅ | ✅ usually |
 | **RogueMaster** | ❌ | ❌ | ✅ usually | ✅ |
 
-The "usually" cases: stock and Momentum diverge slightly. Apps using only common APIs work both ways. Apps using Momentum-specific extensions (extra Sub-GHz protocols, BLE Spam infrastructure) won't work on stock.
+Stock and Momentum are compatible only while their major API versions match. When they do, apps using only common APIs work both ways. Apps using Momentum-specific extensions (extra Sub-GHz protocols, BLE Spam infrastructure) won't work on stock.
 
 ## Where to get apps that "just work"
 

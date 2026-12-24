@@ -33,8 +33,8 @@ This matters for whether `.fap` apps written for one firmware run on another.
 
 | Firmware | API target | `.fap` portability |
 |---|---|---|
-| Stock OFW | 87.x | App Lab apps work |
-| Momentum | 87.1 (tracks stock) | Stock-built `.fap` usually work; Momentum-built apps work on stock; **Momentum-Apps are the safest source** |
+| Stock OFW | 88.x | App Lab apps work |
+| Momentum | 87.1 (one major behind stock) | Apps built for stock 88.x do not load, and vice versa; **Momentum-Apps are the safest source** |
 | Unleashed | own ABI (UL-flavored) | UL apps don't reliably run on stock/Momentum |
 | RogueMaster | tracks Unleashed | Same as UL |
 | SyberxSpace | tracks RogueMaster | Same as RM/UL |
